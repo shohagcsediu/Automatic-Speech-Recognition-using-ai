@@ -1,0 +1,10 @@
+flask==3.0.3
+werkzeug==3.0.3
+pytest==8.2.0
+pytest-mock==3.14.0
+python-dotenv==1.0.1
+# Optional/providers:
+openai>=1.30.0
+faster-whisper>=1.0.3
+# For typing
+typing-extensions>=4.11.0
